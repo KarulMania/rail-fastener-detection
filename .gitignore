@@ -1,0 +1,22 @@
+# Sanal ortam
+.venv/
+
+# Veri seti ve modeller (GitHub büyük dosyaları kabul etmez)
+data/
+*.h5
+*.keras
+*.pt
+*.pth
+saved_model/
+
+# Python önbelleği
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
