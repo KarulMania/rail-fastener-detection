@@ -1,9 +1,9 @@
 # Rail Fastener Defect Detection
 
-Demiryolu bağlantı elemanlarının (fastener) fotoğraflarından **kusurlu / sağlam** sınıflandırması yapan derin öğrenme projesi.
+A deep learning project that classifies photos of railway fasteners as **defective** or **non-defective**.
 
 - **Model:** Xception (transfer learning, PyTorch + timm)
-- **Açıklanabilirlik:** Grad-CAM ile modelin görselde nereye baktığının gösterilmesi
-- **Arayüz:** Streamlit
+- **Explainability:** Grad-CAM shows where the model looks in the image
+- **Interface:** Streamlit
 
-> 🚧 Proje geliştirme aşamasında.
+> 🚧 Work in progress.
